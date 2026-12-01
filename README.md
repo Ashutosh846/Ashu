@@ -1,4 +1,4 @@
-# Polyground-Inspired MERN Personal Portfolio & CMS
+Ashutosh Portfolio
 
 A full-stack, production-ready personal portfolio platform built with the **MERN Stack** (MongoDB Atlas, Express.js, React + Vite, Node.js), **Cloudinary** media management, **Framer Motion + GSAP** animations, and a complete **`/admin`** Content Management System.
 
